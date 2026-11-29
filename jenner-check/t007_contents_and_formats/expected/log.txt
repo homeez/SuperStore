@@ -1,0 +1,39 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          /* write the bundled sample CSV so PROC IMPORT can read it */
+5          filename sscsv "superstore_sample.csv";
+NOTE: Fileref SSCSV assigned to superstore_sample.csv.
+6          data _null_;
+7            file sscsv;
+8            input;
+9            put _infile_;
+10         datalines;
+52         ;
+53         run;
+NOTE: DATA _null_
+
+NOTE: Writing to fileref sscsv (/tmp/work/r_df9f3c6530404f7b9481e8d70e7a5c07/superstore_sample.csv)
+NOTE: Processing inline DATALINES (41 lines)
+
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+54
+55         /* Importing the data*/
+56         proc import datafile="superstore_sample.csv"
+57                     out=store
+58                     dbms=csv
+59                     replace; /* use REPLACE option to replace existing data set */
+60         run;
+NOTE: PROC IMPORT datafile=superstore_sample.csv out=WORK.STORE
+
+40 rows created in WORK.STORE from superstore_sample.csv.
+NOTE: WORK.STORE data set was successfully created.
+61
+62         /* checking the dataset content*/
+63         PROC CONTENTS DATA = store;
+64         RUN;
+NOTE: PROC CONTENTS data=WORK.STORE
+

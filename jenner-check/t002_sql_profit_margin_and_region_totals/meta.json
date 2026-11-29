@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_sql_profit_margin_and_region_totals",
+  "source_file": "superstore .sas",
+  "source_blob_sha": "4d8d067a4382e27b0d39bab9a8fee2af54d0f9ec",
+  "source_commit": "a02f54b4a5daaebb56a976f3f96aeba4905bfd51",
+  "notes": "Two PROC SQL summaries (profit margin by segment and region; total sales by region) on a 40-row sample of the CSV; only the PROC IMPORT path and a sample CSV written by autoexec.sas differ."
+}

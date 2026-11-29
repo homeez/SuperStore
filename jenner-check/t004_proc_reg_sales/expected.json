@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-11-29T12:29:08.722570Z",
+  "_captured_run_id": "r_2b340241c39a45c282fb2dc906e32b1f",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROC IMPORT datafile=superstore_sample.csv out=WORK.STORE",
+    "40 rows created in WORK.STORE from superstore_sample.csv.",
+    "NOTE: PROC REG data=WORK.STORE",
+    "NOTE: PROC REG: processed 1 job(s) in batch"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
