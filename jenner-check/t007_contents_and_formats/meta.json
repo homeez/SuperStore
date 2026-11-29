@@ -1,0 +1,7 @@
+{
+  "bundle": "t007_contents_and_formats",
+  "source_file": "superstore .sas",
+  "source_blob_sha": "4d8d067a4382e27b0d39bab9a8fee2af54d0f9ec",
+  "source_commit": "a02f54b4a5daaebb56a976f3f96aeba4905bfd51",
+  "notes": "PROC IMPORT then PROC CONTENTS on a 40-row sample of the CSV; only the PROC IMPORT path and a sample CSV written by autoexec.sas differ."
+}

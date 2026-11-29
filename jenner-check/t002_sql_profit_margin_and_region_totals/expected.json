@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-11-29T12:29:08.721860Z",
+  "_captured_run_id": "r_5076b800bb374482aca5265a76e23d31",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROC IMPORT datafile=superstore_sample.csv out=WORK.STORE",
+    "40 rows created in WORK.STORE from superstore_sample.csv.",
+    "NOTE: PROC SQL ",
+    "NOTE: PROC SQL statement used."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

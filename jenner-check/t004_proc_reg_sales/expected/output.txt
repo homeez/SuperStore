@@ -1,0 +1,30 @@
+                                                   The Jenner System               12:28 Sunday, November 29, 2026     1
+
+                                                   The REG Procedure
+                                                     Model: MODEL1                                                      
+                                               Dependent Variable: Sales                                                
+
+                                         Number of Observations Read        40
+                                         Number of Observations Used        40
+
+                                                 Analysis of Variance                       
+
+                                                       Sum of     Mean
+                           Source                 DF   Squares    Square   F Value    Pr > F
+                           ---------------  --------  --------  --------  --------  --------
+                           Model                   2   2487868   1243934      5.87    0.0061
+                           Error                  37   7845860    212050                    
+                           Corrected Total        39  10333727                              
+
+                               Root MSE           460.48915    R-Square            0.2408
+                               Dependent Mean     328.73600    Adj R-Sq            0.1997
+                               Coeff Var          140.07871
+
+                                                  Parameter Estimates                        
+
+                          Variable         DF    Estimate  Standard Error   t Value  Pr > |t|
+                          ---------  --------  ----------  --------------  --------  --------
+                          Intercept         1   -26.82861       139.14556     -0.19    0.8482
+                          Quantity          1    89.49771        26.14242      3.42    0.0015
+                          Discount          1  -160.62605       351.01245     -0.46    0.6499
+

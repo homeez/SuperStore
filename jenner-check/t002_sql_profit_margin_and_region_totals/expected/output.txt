@@ -1,0 +1,32 @@
+                                                   The Jenner System               12:28 Sunday, November 29, 2026     1
+
+Segment    Region          Avg_Profit_Margin
+--------------------------------------------
+Consumer   Africa                   0.169698
+Consumer   Central                  -0.39694
+Consumer   EMEA                     0.233231
+Consumer   North                    0.149987
+Consumer   North Asia               0.487179
+Consumer   Oceania                  -0.30357
+Consumer   South                    -0.31106
+Consumer   Southeast Asia           -0.43396
+Consumer   West                     -0.23556
+Corporate  Central                   -0.2447
+Corporate  North                    0.237652
+Corporate  North Asia               0.418112
+Corporate  Oceania                   0.27907
+Corporate  South                     -0.0448
+Corporate  West                     0.029609
+                                                   The Jenner System               12:28 Sunday, November 29, 2026     2
+
+Region          TotalSales
+--------------------------
+Africa             190.956
+Central           10893.34
+EMEA               2286.21
+North              24238.3
+North Asia          847.17
+Oceania            1315.08
+South             15302.06
+Southeast Asia       82.68
+West              28406.62

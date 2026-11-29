@@ -1,0 +1,39 @@
+                                                   The Jenner System               12:28 Sunday, November 29, 2026     1
+
+                                                 The CONTENTS Procedure
+
+                          Data Set Name        WORK.STORE             Observations          40
+                          Member Type          DATA                   Variables             11
+                          Engine               PARQUET                Indexes               0
+                          Created              11/29/2026 12:28:58    Deleted Observations  0
+                          Last Modified        11/29/2026 12:28:58    Compressed            NO
+                          Protection                                  Sorted                NO
+                          Data Set Type
+                          Label
+                          Encoding             utf-8  Unicode (UTF-8)
+
+
+                                           Engine/Host Dependent Information
+
+Filename           /tmp/work/r_df9f3c6530404f7b9481e8d70e7a5c07/work/1c522f7e-2e4e-4e17-bc06-bf513a4a2d1c/store.parquet
+Inode Number       908740
+Access Permission  rw-r--r--
+File Size (bytes)  9071
+
+
+                                      Alphabetic List of Variables and Attributes
+
+                                         #    Variable              Type    Len
+
+                                         7    Discount              Num       8
+                                         4    Order_Priority        Char      8
+                                         8    Profit                Num       8
+                                         6    Quantity              Num       8
+                                         3    Region                Char     14
+                                         5    Sales                 Num       8
+                                        11    SalesAfterDiscount    Num       8
+                                         1    Segment               Char      9
+                                         9    Shipping_Cost         Num       8
+                                         2    Ship_Mode             Char     14
+                                        10    TotalSale             Num       8
+
